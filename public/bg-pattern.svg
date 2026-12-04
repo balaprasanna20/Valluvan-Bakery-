@@ -1,0 +1,45 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <defs>
+    <g id="paisley" fill="none" stroke="#f2e9dd" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0C-18-14-27-32-20-48c5-12 17-19 28-31 12 14 20 24 17 39C22-22 13-8 0 0Z"/>
+      <path d="M0-8c-10-11-13-23-7-35 3-6 8-11 15-17 8 10 12 19 10 29C16-21 9-12 0-8Z"/>
+      <path d="M-4-18c4-10 10-17 18-23M-7-28c-4-1-7-4-9-8m22 7c5 0 8-2 11-6"/>
+      <circle cx="13" cy="-51" r="2"/>
+    </g>
+    <g id="flower" fill="none" stroke="#f2e9dd" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0C-15-11-20-25-13-38-8-47-3-51 0-57 3-51 8-47 13-38 20-25 15-11 0 0Z"/>
+      <path d="M0-6c-7-9-9-19-3-30m3 30c7-9 9-19 3-30"/>
+      <circle cy="-38" r="2"/>
+    </g>
+    <g id="ornament" fill="none" stroke="#f2e9dd" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+      <use href="#flower"/>
+      <use href="#flower" transform="rotate(60)"/>
+      <use href="#flower" transform="rotate(120)"/>
+      <use href="#flower" transform="rotate(180)"/>
+      <use href="#flower" transform="rotate(240)"/>
+      <use href="#flower" transform="rotate(300)"/>
+      <circle r="8"/><circle r="3"/>
+    </g>
+  </defs>
+  <rect width="280" height="280" fill="#fffdf9"/>
+  <g opacity=".9">
+    <g transform="translate(140 140)">
+      <use href="#ornament"/>
+      <use href="#paisley" transform="translate(0 -18) scale(.82)"/>
+      <use href="#paisley" transform="rotate(90) translate(0 -18) scale(.82)"/>
+      <use href="#paisley" transform="rotate(180) translate(0 -18) scale(.82)"/>
+      <use href="#paisley" transform="rotate(270) translate(0 -18) scale(.82)"/>
+      <circle r="65" stroke="#f2e9dd" stroke-width="1.1" fill="none"/>
+      <path d="M0-88c14 9 22 22 20 34-2 13-12 20-20 27-8-7-18-14-20-27-2-12 6-25 20-34Zm0 0v-20m0 108v20m-88-20h20m48-68 15-15m45 0 15 15m-75 75 15-15m45 0 15 15" fill="none" stroke="#f2e9dd" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-92 0c12-7 22-7 32 0-10 7-20 7-32 0Zm184 0c-12-7-22-7-32 0 10 7 20 7 32 0ZM0-92c-7 12-7 22 0 32 7-10 7-20 0-32ZM0 92c-7-12-7-22 0-32 7 10 7 20 0 32Z" fill="none" stroke="#f2e9dd" stroke-width="1.1"/>
+    </g>
+    <g transform="translate(0 0) scale(.56)"><use href="#ornament"/><use href="#paisley" transform="translate(55 -4) rotate(45)"/><use href="#paisley" transform="translate(-55 4) rotate(225)"/></g>
+    <g transform="translate(280 0) scale(.56)"><use href="#ornament"/><use href="#paisley" transform="translate(55 -4) rotate(45)"/><use href="#paisley" transform="translate(-55 4) rotate(225)"/></g>
+    <g transform="translate(0 280) scale(.56)"><use href="#ornament"/><use href="#paisley" transform="translate(55 -4) rotate(45)"/><use href="#paisley" transform="translate(-55 4) rotate(225)"/></g>
+    <g transform="translate(280 280) scale(.56)"><use href="#ornament"/><use href="#paisley" transform="translate(55 -4) rotate(45)"/><use href="#paisley" transform="translate(-55 4) rotate(225)"/></g>
+    <g transform="translate(140 0) scale(.42)"><use href="#paisley" transform="rotate(45)"/><use href="#paisley" transform="rotate(225)"/><use href="#flower" transform="translate(0 -48)"/></g>
+    <g transform="translate(0 140) scale(.42)"><use href="#paisley" transform="rotate(-45)"/><use href="#paisley" transform="rotate(135)"/><use href="#flower" transform="translate(0 -48)"/></g>
+    <g transform="translate(280 140) scale(.42)"><use href="#paisley" transform="rotate(135)"/><use href="#paisley" transform="rotate(315)"/><use href="#flower" transform="translate(0 -48)"/></g>
+    <g transform="translate(140 280) scale(.42)"><use href="#paisley" transform="rotate(-135)"/><use href="#paisley" transform="rotate(45)"/><use href="#flower" transform="translate(0 -48)"/></g>
+  </g>
+</svg>

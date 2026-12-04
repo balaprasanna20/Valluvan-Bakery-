@@ -1,0 +1,10 @@
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import AddToCartButton from '@/components/add-to-cart-button';
+import { readStore } from '@/lib/store-data';
+
+export const dynamic='force-dynamic';
+export default async function ProductPage({params}:{params:Promise<{slug:string}>}){
+  const {slug}=await params;const state=await readStore();const product=state.products.find(item=>item.slug===slug&&item.active);if(!product)notFound();
+  return <main className="storefront product-detail-page"><div className="shipping-bar">Freshly made, thoughtfully packed, delivered to your door.</div><header className="store-header product-detail-header"><a className="store-logo" href="/"><img src="/valluvan-logo.png" alt="Valluvan Bakery & Cafe"/></a><Link href="/collections/sweets">Shop collections</Link></header><nav className="product-breadcrumb"><Link href="/">Home</Link><span>/</span><Link href={`/collections/${product.category.toLowerCase().replace(/&/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}`}>{product.category}</Link><span>/</span><span>{product.name}</span></nav><section className="product-detail-layout"><div className="product-detail-photo"><img src={product.image} alt={product.name}/></div><div className="product-detail-copy"><span className="checkout-kicker">{product.category.toUpperCase()}</span><h1>{product.name}</h1><p>{product.description}</p><div className="product-detail-price">₹{product.price.toFixed(2)} <small>/ {product.weight}</small></div><p className={product.inventory>0?'product-in-stock':'product-out-of-stock'}>{product.inventory>0?`${product.inventory} in stock`:'Currently out of stock'}</p>{product.inventory>0&&<AddToCartButton product={product}/>}<p className="product-detail-shipping">Standard delivery. Order updates are sent to the email used at checkout.</p><Link className="product-return-link" href="/collections/sweets">Continue shopping</Link></div></section><footer className="store-footer collection-footer"><div className="footer-bottom"><span>© Valluvan Bakery &amp; Cafe</span><Link href="/">Home</Link></div></footer></main>;
+}
